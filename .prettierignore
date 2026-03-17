@@ -1,0 +1,26 @@
+# Prettier ignore file
+
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Version control
+.git/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
